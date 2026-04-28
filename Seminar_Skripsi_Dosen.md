@@ -95,3 +95,50 @@ modelnya IndoBert, LDA
 ## 8. Pak Abdun
 
 Judul : National Car Dev in Indonesia With Multiplicative Analytic Hierarchy Process
+
+jika datanya dri manusia itu harus pakai rumus sampling
+
+kita harus punya margin error, penelitian jangan nipu, error bnyak salah, atau sering miss dan kekurangan itu tidak apa apa asal kasi tahu alasannya kenapa dan bisa di ceritakan, jangan memaksakan sesuatu
+
+jika kuantitatif itu harus linkert agar bisa di hitung
+
+## 9. Bu Layli
+
+Judul Identify Review of PeduliLindungi app using topic modeling with Latebt Dirichet Allocation Methof
+
+Data Source : 15000 Komentar PLaystore web APP Peduli lindungi
+
+Preprocessing : case folding, cleansing, normalization, stopword removal manual. stemminng, tokenizing, 
+
+Model: Latent Dirichet Allocation (LDA)
+
+apa itu Nilai coherence 0,47? ->  bagaimana kemiripan antar kata dalam satu topik, semakin besar semakin bagus
+
+## 10. Pak Suhadi
+
+Judul: Implementasi Teknologi  Virtual Reality Sebagai media pembelajaran interaktif dalam meningkatkan pemahaman sistem tata surya pada siswa sekolah dasar
+
+Metode penelitian : 
+- SDLC Model Waterfall : Pengumpulan data tata surya, analisis data, pembuatan objek 3d, Perancangan apk, Mmebuat apk, implementasi VR, Pengujian system 
+
+## 11. Pak Rizki
+
+Mngetest jaringan terbaik di antara 34 provinsi di indonesia dengan SPK
+
+data mentah : dari BPS
+ Pake Metode PSI
+
+## 12. Pak Darwan 
+
+Penelitian tntang Chest X-Ray covid 19 dengan normal
+
+dataset normal dan covid-19 25:25
+
+innputnya pake dua ada glcm dan statistic
+
+Model : ANN-RBF
+
+Evaluasi : 
+K-Fold Cross Validation K=5
+Pembagian data 80% training 20% testing
+Confussion Matrix
